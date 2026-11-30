@@ -48,6 +48,23 @@ jobs:
         run: |
           npm run chunithm:fetch-songs
 
+      - name: Fetch extra CHUNITHM data (needs repository secrets)
+        env:
+          CHUNITHM_CHUNIREC_ACCESS_TOKEN: ${{ secrets.CHUNITHM_CHUNIREC_ACCESS_TOKEN }}
+          CHUNITHM_INTL_SEGA_ID: ${{ secrets.CHUNITHM_INTL_SEGA_ID }}
+          CHUNITHM_INTL_SEGA_PASSWORD: ${{ secrets.CHUNITHM_INTL_SEGA_PASSWORD }}
+        run: |
+          if [ -n "$CHUNITHM_INTL_SEGA_ID" ] && [ -n "$CHUNITHM_INTL_SEGA_PASSWORD" ]; then
+            npm run chunithm:fetch-intl-sheets || echo "[!] intl sheets failed, continuing"
+          else
+            echo "[i] CHUNITHM_INTL_SEGA_* not set - skipping intl sheets"
+          fi
+          if [ -n "$CHUNITHM_CHUNIREC_ACCESS_TOKEN" ]; then
+            npm run chunithm:fetch-extras || echo "[!] extras failed, continuing"
+            npm run chunithm:fetch-sheet-extras-v2 || echo "[!] sheet extras failed, continuing"
+          else
+            echo "[i] CHUNITHM_CHUNIREC_ACCESS_TOKEN not set - skipping extras"
+          fi
       - name: Generate CHUNITHM data.json
         env:
           NODE_OPTIONS: --max-old-space-size=2048
