@@ -43,10 +43,16 @@ jobs:
           npm run db:migrate:all
 
       - name: Fetch CHUNITHM songs (populate DB)
-        # This step fetches the basic song list that gen-json uses.
-        # Optional extra fetches (intl sheets, extras) require secrets and are not run here.
+        # SEGA's public list is the base, but it only contains songs that are
+        # still on the official site. It is reconciled with the published
+        # arcade-songs database in the next step.
         run: |
           npm run chunithm:fetch-songs
+
+      - name: Import CHUNITHM songs from the arcade-songs database
+        # Adds collab/delisted tracks that never appear in SEGA's music.json.
+        run: |
+          npm run chunithm:import-zetaraku
 
       - name: Fetch extra CHUNITHM data (needs repository secrets)
         env:
