@@ -4391,10 +4391,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "13",
-					"levelValue": 13,
+					"level": "13+",
+					"levelValue": 13.5,
 					"internalLevel": null,
-					"internalLevelValue": 13,
+					"internalLevelValue": 13.5,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -8782,10 +8782,10 @@
 				{
 					"type": "std",
 					"difficulty": "ultima",
-					"level": "14",
-					"levelValue": 14,
+					"level": "14+",
+					"levelValue": 14.5,
 					"internalLevel": null,
-					"internalLevelValue": 14,
+					"internalLevelValue": 14.5,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -10724,10 +10724,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "13+",
-					"levelValue": 13.5,
+					"level": "14",
+					"levelValue": 14,
 					"internalLevel": null,
-					"internalLevelValue": 13.5,
+					"internalLevelValue": 14,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -11342,10 +11342,10 @@
 				{
 					"type": "std",
 					"difficulty": "expert",
-					"level": "12+",
-					"levelValue": 12.5,
+					"level": "13",
+					"levelValue": 13,
 					"internalLevel": null,
-					"internalLevelValue": 12.5,
+					"internalLevelValue": 13,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -11548,10 +11548,10 @@
 				{
 					"type": "std",
 					"difficulty": "expert",
-					"level": "9+",
-					"levelValue": 9.5,
-					"internalLevel": "9.5",
-					"internalLevelValue": 9.5,
+					"level": "11",
+					"levelValue": 11,
+					"internalLevel": null,
+					"internalLevelValue": 11,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -13681,10 +13681,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "11+",
-					"levelValue": 11.5,
+					"level": "12",
+					"levelValue": 12,
 					"internalLevel": null,
-					"internalLevelValue": 11.5,
+					"internalLevelValue": 12,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -23097,10 +23097,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "11+",
-					"levelValue": 11.5,
+					"level": "12",
+					"levelValue": 12,
 					"internalLevel": null,
-					"internalLevelValue": 11.5,
+					"internalLevelValue": 12,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -45005,10 +45005,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "13",
-					"levelValue": 13,
+					"level": "13+",
+					"levelValue": 13.5,
 					"internalLevel": null,
-					"internalLevelValue": 13,
+					"internalLevelValue": 13.5,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -52568,10 +52568,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "13",
-					"levelValue": 13,
+					"level": "13+",
+					"levelValue": 13.5,
 					"internalLevel": null,
-					"internalLevelValue": 13,
+					"internalLevelValue": 13.5,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -80694,10 +80694,10 @@
 				{
 					"type": "std",
 					"difficulty": "expert",
-					"level": "13",
-					"levelValue": 13,
+					"level": "13+",
+					"levelValue": 13.5,
 					"internalLevel": null,
-					"internalLevelValue": 13,
+					"internalLevelValue": 13.5,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -80716,10 +80716,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "14+",
-					"levelValue": 14.5,
+					"level": "15",
+					"levelValue": 15,
 					"internalLevel": null,
-					"internalLevelValue": 14.5,
+					"internalLevelValue": 15,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -115640,10 +115640,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "14",
-					"levelValue": 14,
+					"level": "14+",
+					"levelValue": 14.5,
 					"internalLevel": null,
-					"internalLevelValue": 14,
+					"internalLevelValue": 14.5,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -116236,10 +116236,10 @@
 				{
 					"type": "std",
 					"difficulty": "expert",
-					"level": "12",
-					"levelValue": 12,
+					"level": "12+",
+					"levelValue": 12.5,
 					"internalLevel": null,
-					"internalLevelValue": 12,
+					"internalLevelValue": 12.5,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -117494,10 +117494,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "14+",
-					"levelValue": 14.5,
+					"level": "15",
+					"levelValue": 15,
 					"internalLevel": null,
-					"internalLevelValue": 14.5,
+					"internalLevelValue": 15,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -166815,10 +166815,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "14+",
-					"levelValue": 14.5,
+					"level": "14",
+					"levelValue": 14,
 					"internalLevel": null,
-					"internalLevelValue": 14.5,
+					"internalLevelValue": 14,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -166918,10 +166918,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "14+",
-					"levelValue": 14.5,
+					"level": "15",
+					"levelValue": 15,
 					"internalLevel": null,
-					"internalLevelValue": 14.5,
+					"internalLevelValue": 15,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -168485,10 +168485,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "14",
-					"levelValue": 14,
+					"level": "14+",
+					"levelValue": 14.5,
 					"internalLevel": null,
-					"internalLevelValue": 14,
+					"internalLevelValue": 14.5,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -168794,10 +168794,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "12",
-					"levelValue": 12,
+					"level": "12+",
+					"levelValue": 12.5,
 					"internalLevel": null,
-					"internalLevelValue": 12,
+					"internalLevelValue": 12.5,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -169949,10 +169949,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "12",
-					"levelValue": 12,
+					"level": "11+",
+					"levelValue": 11.5,
 					"internalLevel": null,
-					"internalLevelValue": 12,
+					"internalLevelValue": 11.5,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -170692,10 +170692,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "12+",
-					"levelValue": 12.5,
+					"level": "13",
+					"levelValue": 13,
 					"internalLevel": null,
-					"internalLevelValue": 12.5,
+					"internalLevelValue": 13,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -171619,10 +171619,10 @@
 				{
 					"type": "std",
 					"difficulty": "expert",
-					"level": "13",
-					"levelValue": 13,
+					"level": "13+",
+					"levelValue": 13.5,
 					"internalLevel": null,
-					"internalLevelValue": 13,
+					"internalLevelValue": 13.5,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -173598,10 +173598,10 @@
 				{
 					"type": "std",
 					"difficulty": "master",
-					"level": "15",
-					"levelValue": 15,
+					"level": "14+",
+					"levelValue": 14.5,
 					"internalLevel": null,
-					"internalLevelValue": 15,
+					"internalLevelValue": 14.5,
 					"noteDesigner": null,
 					"noteCounts": {
 						"tap": null,
@@ -179358,7 +179358,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -179380,7 +179380,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -179402,7 +179402,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -179424,7 +179424,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -179667,7 +179667,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -179689,7 +179689,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -179711,7 +179711,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -179733,7 +179733,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -179770,7 +179770,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -179792,7 +179792,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -179814,7 +179814,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -179836,7 +179836,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -179873,7 +179873,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -179895,7 +179895,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -179917,7 +179917,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -179939,7 +179939,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -185023,7 +185023,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -185045,7 +185045,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -185067,7 +185067,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -185089,7 +185089,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -190950,7 +190950,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": true
@@ -191875,7 +191875,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": true
@@ -196709,7 +196709,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -196731,7 +196731,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -196753,7 +196753,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -196775,7 +196775,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -196812,7 +196812,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -196834,7 +196834,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -196856,7 +196856,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -196878,7 +196878,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -196915,7 +196915,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -196937,7 +196937,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -196959,7 +196959,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -196981,7 +196981,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197018,7 +197018,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197040,7 +197040,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197062,7 +197062,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197084,7 +197084,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197121,7 +197121,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197143,7 +197143,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197165,7 +197165,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197187,7 +197187,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197335,7 +197335,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197357,7 +197357,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197379,7 +197379,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197401,7 +197401,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197438,7 +197438,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197460,7 +197460,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197482,7 +197482,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197504,7 +197504,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197541,7 +197541,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197563,7 +197563,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197585,7 +197585,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197607,7 +197607,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197644,7 +197644,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197666,7 +197666,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197688,7 +197688,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197710,7 +197710,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197747,7 +197747,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197769,7 +197769,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197791,7 +197791,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197813,7 +197813,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -197998,7 +197998,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -198020,7 +198020,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -198042,7 +198042,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -198064,7 +198064,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -198101,7 +198101,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -198123,7 +198123,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -198145,7 +198145,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -198167,7 +198167,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": false
@@ -198278,7 +198278,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198300,7 +198300,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198322,7 +198322,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198344,7 +198344,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198484,7 +198484,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198506,7 +198506,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198528,7 +198528,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198550,7 +198550,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198587,7 +198587,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198609,7 +198609,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198631,7 +198631,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198653,7 +198653,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198690,7 +198690,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198712,7 +198712,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198734,7 +198734,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198756,7 +198756,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198778,7 +198778,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198815,7 +198815,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198837,7 +198837,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198859,7 +198859,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198881,7 +198881,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -198992,7 +198992,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -199014,7 +199014,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -199036,7 +199036,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -199058,7 +199058,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -199095,7 +199095,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -199117,7 +199117,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -199139,7 +199139,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -199161,7 +199161,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -199198,7 +199198,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -199220,7 +199220,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -199242,7 +199242,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -199264,7 +199264,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": false
@@ -199449,7 +199449,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": true
@@ -199486,7 +199486,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": true
@@ -199523,7 +199523,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": true
@@ -199597,7 +199597,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": true
@@ -199634,7 +199634,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": true
@@ -199671,7 +199671,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": true
 					},
 					"isSpecial": true
@@ -199708,7 +199708,7 @@
 						"total": null
 					},
 					"regions": {
-						"jp": true,
+						"jp": false,
 						"intl": false
 					},
 					"isSpecial": true
@@ -202851,5 +202851,5 @@
 			"name": "海外版 (International ver.)"
 		}
 	],
-	"updateTime": "2026-12-10T16:07:31.958Z"
+	"updateTime": "2026-12-11T17:20:55.914Z"
 }
